@@ -11,7 +11,7 @@ prompt="Generate 5 interview questions for the role of" + role
 if st.button("Generate response"):
   response=client.chat.completions.create(
   model="openai/gpt-oss-20b",
-  messages=[{"role":system,"content":"you are a 10 years experienced Technical interviewer"},
+  messages=[{"role":"system","content":"you are a 10 years experienced Technical interviewer"},
   {"role":"user","content":prompt}],
   temperature=0.7)
   output=response.choices[0].message.content
