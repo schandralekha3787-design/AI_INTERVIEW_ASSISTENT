@@ -3,7 +3,7 @@ from groq import Groq
 st.set_page_config(page_title ="ai_interview_assist")
 st.title("AI INTERVIEW ASSISTANT")
 st.caption("Created by chnadralekha")
-role=st.selection("Job role",
+role=st.selectbox("Job role",
                   ["Python developer","Java developer","Data Analyst","Full stack developer"])
 key=st.secrets("GROQ_API_KEY")
 client=Groq(api_key= key)
