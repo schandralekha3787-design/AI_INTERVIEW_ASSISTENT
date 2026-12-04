@@ -23,7 +23,7 @@ with st.sidebar:
     with tab2:
         st.write("AI Interview Assistant is a web application that generates interview questions based on the selected job role and difficulty level.")
 
-key = st.secrets["groq_api_key"]
+key = st.secrets["GROQ_API_KEY"]
 client = Groq(api_key=key)
 
 model = st.radio("Select Model",
